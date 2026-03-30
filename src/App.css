@@ -1,0 +1,94 @@
+/**
+ * ============================================
+ * Fichier : App.css
+ * Description : Styles personnalisés de l'application ToDo List.
+ *
+ * Contient les styles pour :
+ * - Le container principal avec l'image d'arrière-plan
+ * - L'overlay semi-transparent
+ * - Le titre avec la couleur violette
+ * - Le formulaire d'ajout de tâche (effet glassmorphism)
+ * - Les items Accordion personnalisés
+ * - Les boutons avec la couleur primaire personnalisée
+ * ============================================
+ */
+
+/* ===== Container principal ===== */
+/* Image d'arrière-plan couvrant toute la page avec un effet fixe (parallax) */
+.app-container {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* ===== Overlay ===== */
+/* Couche semi-transparente au-dessus de l'image pour améliorer le contraste */
+.overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Titre de l'application ===== */
+/* Style violet avec un léger effet d'ombre pour la lisibilité */
+.title {
+  color: #7c3aed;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Formulaire d'ajout de tâche ===== */
+/* Effet glassmorphism : fond blanc semi-transparent avec coins arrondis et ombre */
+.task-form-container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ===== Accordion (liste des tâches) ===== */
+/* Suppression des bordures par défaut et ajout d'une ombre subtile */
+.accordion-item {
+  border: none !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  max-width: 700px;
+  margin: 0 auto 10px auto;
+}
+
+/* En-tête de l'Accordion avec fond blanc semi-transparent */
+.accordion-button {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border-radius: 8px !important;
+  font-size: 1rem;
+  color: #333 !important;
+  box-shadow: none !important;
+}
+
+/* Style de l'en-tête quand l'Accordion est ouvert */
+.accordion-button:not(.collapsed) {
+  background: rgba(255, 255, 255, 1) !important;
+  color: #333 !important;
+}
+
+/* Icône de la flèche de l'Accordion */
+.accordion-button::after {
+  filter: none;
+}
+
+/* ===== Bouton primaire personnalisé ===== */
+/* Couleur violette pour correspondre au thème de l'application */
+.btn-primary {
+  background-color: #7c3aed !important;
+  border-color: #7c3aed !important;
+}
+
+/* Effet hover : violet légèrement plus foncé */
+.btn-primary:hover {
+  background-color: #6d28d9 !important;
+  border-color: #6d28d9 !important;
+}

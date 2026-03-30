@@ -1,0 +1,25 @@
+/**
+ * ============================================
+ * Fichier : index.css
+ * Description : Styles globaux de l'application.
+ *
+ * Reset CSS pour uniformiser l'apparence sur tous les navigateurs :
+ * - Suppression des marges et paddings par défaut
+ * - Utilisation de box-sizing: border-box pour un calcul de taille intuitif
+ * - Police de caractères moderne et lissage du rendu des fonts
+ * ============================================
+ */
+
+/* Reset CSS global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Styles de base du body */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased; /* Lissage des polices sur WebKit (Chrome, Safari) */
+  -moz-osx-font-smoothing: grayscale; /* Lissage des polices sur Firefox macOS */
+}
